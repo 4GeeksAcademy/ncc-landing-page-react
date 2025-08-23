@@ -1,11 +1,51 @@
-/* 
+@media (max-width: 768px) {
+  .jumbotron-section {
+    padding: 2rem 0 !important;
+  }
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+  .jumbotron-section h1 {
+    font-size: 2.5rem !important;
+  }
 
-*/
+  .jumbotron-section .lead {
+    font-size: 1.1rem !important;
+    margin-bottom: 2rem !important;
+  }
+
+  .card-section {
+    margin: 2rem 0 !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .card {
+    margin-bottom: 2rem;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex-grow: 1;
+}
+
+@media (max-width: 576px) {
+  .btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  .card .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}

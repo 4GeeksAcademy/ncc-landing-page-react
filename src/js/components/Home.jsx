@@ -1,28 +1,39 @@
 import React from "react";
+import Navbar from "./Navbar";
+import Jumbotron from "./Jumbotron";
+import Card from "./Card";
+import Footer from "./Footer";
 
-//include images into your bundle
-import rigoImage from "../../img/rigo-baby.jpg";
-
-//create your first component
 const Home = () => {
-	return (
-		<div className="text-center">
-            
+  return (
+    <>
+      <Navbar />
+      <Jumbotron />
 
-			<h1 className="text-center mt-5">Hello Rigo!</h1>
-			<p>
-				<img src={rigoImage} />
-			</p>
-			<a href="#" className="btn btn-success">
-				If you see this green button... bootstrap is working...
-			</a>
-			<p>
-				Made by{" "}
-				<a href="http://www.4geeksacademy.com">4Geeks Academy</a>, with
-				love!
-			</p>
-		</div>
-	);
+      <div className="container my-5 card-section">
+        <div className="row">
+          <Card
+            title="Primera Card"
+            description="Descripción personalizada para la primera tarjeta."
+          />
+          <Card
+            title="Segunda Card"
+            description="Descripción personalizada para la segunda tarjeta."
+          />
+          <Card
+            title="Tercera Card"
+            description="Descripción personalizada para la tercera tarjeta."
+          />
+          <Card
+            title="Cuarta Card"
+            description="Descripción personalizada para la cuarta tarjeta."
+          />
+        </div>
+      </div>
+
+      <Footer />
+    </>
+  );
 };
 
 export default Home;
